@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cortimotores GDL CyG — Especialistas en cortinas metálicas, automatización de portones y motores eléctricos en Guadalajara, Zapopan, Tlaquepaque y Tonalá. Instalación, reparación y mantenimiento a domicilio.">
+<meta name="keywords" content="cortinas metálicas Guadalajara, cortinas enrollables, motores para cortina metálica, portones automáticos, automatización portones GDL, reparación cortinas metálicas, mantenimiento preventivo, canceles domésticos, cortinas metálicas Zapopan, instalación motores eléctricos">
+<meta property="og:title" content="Cortimotores GDL CyG | Cortinas Metálicas y Automatización — Guadalajara">
+<meta property="og:description" content="Instalación, reparación y automatización de cortinas metálicas, portones y canceles domésticos. Atendemos Guadalajara, Zapopan, Tlaquepaque y Tonalá.">
+<meta property="og:type" content="website">
+<title>Cortimotores GDL CyG | Cortinas Metálicas y Automatización — Guadalajara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#inicio" class="nav-logo">
+    <div class="logo-hex">⚡</div>
+    Cortimotores GDL <span>CyG</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#problemas">Soluciones</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#contacto" class="nav-wa">💬 WhatsApp</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#inicio"    onclick="closeMenu()">Inicio <span>→</span></a>
+  <a href="#servicios" onclick="closeMenu()">Servicios <span>→</span></a>
+  <a href="#problemas" onclick="closeMenu()">Soluciones <span>→</span></a>
+  <a href="#nosotros"  onclick="closeMenu()">Nosotros <span>→</span></a>
+  <a href="#galeria"   onclick="closeMenu()">Galería <span>→</span></a>
+  <a href="https://api.whatsapp.com/send?phone=523319757072" target="_blank" onclick="closeMenu()">💬 Escribir por WhatsApp <span>↗</span></a>
+</div>
+
+<!-- HERO -->
+<section id="inicio">
+  <!-- HERO BACKGROUND SLIDER -->
+  <div class="hero-slider" id="heroSlider">
+    <div class="hero-slide active" id="slide-0"
+         style="background-image:url('images/cortina-metalica.jpg')"></div>
+    <div class="hero-slide" id="slide-1"
+         style="background-image:url('images/motor-electrico.png')"></div>
+  </div>
+  <div class="slider-dots" id="sliderDots">
+    <button class="slider-dot active" onclick="goSlide(0)" aria-label="Slide 1"></button>
+    <button class="slider-dot" onclick="goSlide(1)" aria-label="Slide 2"></button>
+  </div>
+  <div class="hero-bg"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Servicio a domicilio · Área Metropolitana GDL</div>
+    <h1 class="hero-h1">
+      Cortinas Metálicas
+      <em>&amp; Automatización</em>
+    </h1>
+    <p class="hero-lead">
+      Instalación, reparación y mantenimiento de cortinas metálicas, motores eléctricos, portones y canceles domésticos. Atendemos negocios y hogares en Guadalajara, Zapopan, Tlaquepaque y Tonalá.
+    </p>
+    <div class="cta-row">
+      <a href="https://api.whatsapp.com/send?phone=523319757072" class="btn-wa" target="_blank">
+        💬 Cotizar por WhatsApp
+      </a>
+      <a href="#servicios" class="btn-outline">Ver Servicios →</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <span class="num">10+</span>
+        <span class="lbl">Años de Experiencia</span>
+      </div>
+      <div class="trust-item">
+        <span class="num">GDL</span>
+        <span class="lbl">Área Metropolitana</span>
+      </div>
+      <div class="trust-item">
+        <span class="num">Hoy</span>
+        <span class="lbl">Respuesta Rápida</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="diagram">
+      <div class="d-ring d-ring-1"><div class="d-dot"></div></div>
+      <div class="d-ring d-ring-2"></div>
+      <div class="d-ring d-ring-3"><div class="d-dot"></div></div>
+      <div class="d-core">⚙️</div>
+      <span class="d-lbl dl-1">FABRICACIÓN</span>
+      <span class="d-lbl dl-2">AUTOMATIZACIÓN</span>
+      <span class="d-lbl dl-3">INSTALACIÓN</span>
+      <span class="d-lbl dl-4">REPARACIÓN</span>
+      <span class="d-lbl dl-5">MANTENIMIENTO</span>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="srv-hdr reveal">
+    <div>
+      <div class="section-eyebrow">Lo que hacemos</div>
+      <h2 class="section-h2">Servicios<br>Integrales</h2>
+    </div>
+    <p class="section-sub">
+      Todo lo que necesita para sus cortinas metálicas, portones y canceles en un solo lugar. Desde la fabricación hasta el mantenimiento, con garantía en cada trabajo.
+    </p>
+  </div>
+  <div class="srv-grid reveal">
+    <div class="srv-card">
+      <span class="srv-num">// 01</span>
+      <span class="srv-icon">🏭</span>
+      <h3 class="srv-title">Fabricación de Cortinas</h3>
+      <p class="srv-desc">Fabricamos cortinas metálicas enrollables a medida para cualquier vano, con acero de alta resistencia y acabados duraderos.</p>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">// 02</span>
+      <span class="srv-icon">🔧</span>
+      <h3 class="srv-title">Instalación</h3>
+      <p class="srv-desc">Instalación y automatización de cortinas metálicas. También automatizamos portones corredizos, batientes y canceles domésticos existentes.</p>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">// 03</span>
+      <span class="srv-icon">⚡</span>
+      <h3 class="srv-title">Reparación de Motores</h3>
+      <p class="srv-desc">Diagnóstico y reparación de motores eléctricos para cortinas, portones y canceles. Atendemos todas las marcas del mercado.</p>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">// 04</span>
+      <span class="srv-icon">🛡️</span>
+      <h3 class="srv-title">Mantenimiento Preventivo</h3>
+      <p class="srv-desc">Revisiones periódicas para evitar fallas costosas: lubricación, ajuste de tensión, calibración y revisión eléctrica completa.</p>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">// 05</span>
+      <span class="srv-icon">📱</span>
+      <h3 class="srv-title">Automatización</h3>
+      <p class="srv-desc">Convertimos su cortina o portón manual en automático. Instalamos motores eléctricos, controles remotos y sensores según el tipo de equipo y las necesidades del cliente.</p>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">// 06</span>
+      <span class="srv-icon">🔩</span>
+      <h3 class="srv-title">Cambio de Refacciones</h3>
+      <p class="srv-desc">Resortes, guías, poleas, cadenas, tablillas y tarjetas electrónicas. Refacciones originales y de alta calidad garantizadas.</p>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">// 07</span>
+      <span class="srv-icon">🚪</span>
+      <h3 class="srv-title">Portones y Canceles</h3>
+      <p class="srv-desc">Automatización y reparación de portones corredizos, batientes y canceles domésticos con control remoto.</p>
+    </div>
+    <div class="srv-card">
+      <span class="srv-num">// 08</span>
+      <span class="srv-icon">🔄</span>
+      <h3 class="srv-title">Reemplazo Completo</h3>
+      <p class="srv-desc">Cuando la reparación ya no es viable, instalamos cortina o portón nuevo con garantía escrita y precio justo.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- PROBLEMAS -->
+<section id="problemas">
+  <div class="prob-layout">
+    <div class="prob-content reveal">
+      <div class="section-eyebrow">¿Tiene alguno de estos problemas?</div>
+      <h2 class="section-h2">Los Resolvemos<br>el Mismo Día</h2>
+      <p class="section-sub">
+        Si su cortina, portón o cancel presenta alguna de estas fallas, contáctenos ahora. Enviamos un técnico a domicilio y le damos solución el mismo día en toda el área de Guadalajara.
+      </p>
+      <div class="urgent-box">
+        <div class="u-icon">🚨</div>
+        <div>
+          <strong>Atención urgente disponible</strong>
+          <span>Escríbanos por WhatsApp o llámenos y un técnico se desplazará a su domicilio hoy mismo. Sin costos ocultos.</span>
+        </div>
+      </div>
+      <div style="margin-top:1.8rem">
+        <a href="https://api.whatsapp.com/send?phone=523319757072" class="btn-wa" target="_blank">💬 Reportar Falla Ahora</a>
+      </div>
+    </div>
+    <div class="prob-grid reveal">
+      <div class="prob-card">
+        <span class="prob-icon">🔒</span>
+        <p class="prob-title">Cortina Atorada</p>
+        <p class="prob-desc">No sube, no baja o se queda a medias. La desbloqueamos y ajustamos en el lugar.</p>
+      </div>
+      <div class="prob-card">
+        <span class="prob-icon">⚡</span>
+        <p class="prob-title">Motor sin Respuesta</p>
+        <p class="prob-desc">No enciende o no responde al control. Diagnóstico eléctrico completo incluido.</p>
+      </div>
+      <div class="prob-card">
+        <span class="prob-icon">🚧</span>
+        <p class="prob-title">Portón Trabado</p>
+        <p class="prob-desc">No abre o no cierra correctamente. Revisión mecánica y calibración en sitio.</p>
+      </div>
+      <div class="prob-card">
+        <span class="prob-icon">🔊</span>
+        <p class="prob-title">Ruidos Extraños</p>
+        <p class="prob-desc">Chirridos, golpes o vibraciones al operar. Indicadores de piezas desgastadas.</p>
+      </div>
+      <div class="prob-card">
+        <span class="prob-icon">💡</span>
+        <p class="prob-title">Fallas Eléctricas</p>
+        <p class="prob-desc">Corto circuito, tarjeta quemada o fusibles fundidos. Reparación eléctrica especializada.</p>
+      </div>
+      <div class="prob-card">
+        <span class="prob-icon">🔩</span>
+        <p class="prob-title">Piezas Rotas</p>
+        <p class="prob-desc">Resortes, guías o tablillas dañadas. Cambio inmediato con piezas de calidad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ATENDEMOS A -->
+<section id="clientes">
+  <div class="cli-intro reveal">
+    <div class="section-eyebrow">Atención para</div>
+    <h2 class="section-h2">Servimos a Cualquier<br>Tipo de Cliente</h2>
+    <p class="section-sub">El mismo nivel de profesionalismo y compromiso, ya sea para una casa particular o una empresa con múltiples instalaciones.</p>
+  </div>
+  <div class="cli-grid reveal">
+    <div class="cli-card">
+      <span class="cli-icon">🏪</span>
+      <p class="cli-name">Negocios</p>
+      <p class="cli-desc">Tiendas, restaurantes y comercios que necesitan accesos seguros y funcionales.</p>
+    </div>
+    <div class="cli-card">
+      <span class="cli-icon">🏬</span>
+      <p class="cli-name">Locales</p>
+      <p class="cli-desc">Locales en plazas y centros comerciales con cortinas metálicas de seguridad.</p>
+    </div>
+    <div class="cli-card">
+      <span class="cli-icon">🏭</span>
+      <p class="cli-name">Bodegas</p>
+      <p class="cli-desc">Bodegas e industrias con cortinas de gran tamaño y alto tráfico diario.</p>
+    </div>
+    <div class="cli-card">
+      <span class="cli-icon">🏠</span>
+      <p class="cli-name">Casas</p>
+      <p class="cli-desc">Hogares con portones automáticos, canceles y accesos residenciales.</p>
+    </div>
+    <div class="cli-card">
+      <span class="cli-icon">🏢</span>
+      <p class="cli-name">Empresas</p>
+      <p class="cli-desc">Empresas con múltiples instalaciones que requieren mantenimiento programado.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+  <div class="about-frame reveal">
+    <div class="feat-row">
+      <div class="feat-ico">⚡</div>
+      <div class="feat-txt">
+        <strong>Diagnóstico Rápido y Gratuito</strong>
+        <span>Evaluamos el problema en su domicilio sin costo. Le decimos qué falla y cuánto cuesta antes de empezar.</span>
+      </div>
+    </div>
+    <div class="feat-row">
+      <div class="feat-ico">🛡️</div>
+      <div class="feat-txt">
+        <strong>Garantía por Escrito en Todo Trabajo</strong>
+        <span>Cada servicio tiene garantía documentada. Si algo falla, regresamos sin costo adicional.</span>
+      </div>
+    </div>
+    <div class="feat-row">
+      <div class="feat-ico">🔧</div>
+      <div class="feat-txt">
+        <strong>Todas las Marcas y Modelos</strong>
+        <span>Trabajamos con motores Accessmatic, FAAC, BFT, Came, LiftMaster, Nice y cualquier otra marca.</span>
+      </div>
+    </div>
+    <div class="feat-row">
+      <div class="feat-ico">📍</div>
+      <div class="feat-txt">
+        <strong>Toda el Área Metropolitana</strong>
+        <span>Guadalajara, Zapopan, Tlaquepaque y Tonalá. Atendemos a domicilio en toda el área metropolitana. También vamos fuera del área metropolitana.</span>
+      </div>
+    </div>
+  </div>
+  <div class="about-content reveal">
+    <div class="section-eyebrow">Quiénes somos</div>
+    <h2 class="section-h2">Técnicos Especialistas<br>en Cortinas Metálicas</h2>
+    <p class="section-sub">
+      Somos un equipo de técnicos especializados con más de 10 años de experiencia en cortinas metálicas, motores eléctricos, automatización de portones y canceles domésticos.
+    </p>
+    <p class="section-sub" style="margin-top:.9rem">
+      Nos distingue la honestidad, la rapidez de respuesta y la calidad de cada trabajo. No cobramos si no podemos solucionar el problema.
+    </p>
+    <div class="badges">
+      <span class="badge">✓ Diagnóstico Gratis</span>
+      <span class="badge">✓ Garantía Escrita</span>
+      <span class="badge">✓ Servicio a Domicilio</span>
+      <span class="badge">✓ Todas las Marcas</span>
+      <span class="badge">✓ Atención Urgente</span>
+      <span class="badge">✓ Sin Costos Ocultos</span>
+    </div>
+    <div style="margin-top:2rem">
+      <a href="https://api.whatsapp.com/send?phone=523319757072" class="btn-wa" target="_blank">💬 Solicitar Presupuesto</a>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- GALERÍA -->
+<section id="galeria">
+  <div style="margin-bottom:2.8rem" class="reveal">
+    <div class="section-eyebrow">Productos que instalamos</div>
+    <h2 class="section-h2">Cortinas Metálicas<br>y Motores Eléctricos</h2>
+    <p class="section-sub">Fotos reales de los productos y equipos con los que trabajamos a diario en Guadalajara y área metropolitana.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gal-card">
+      <img src="images/cortina-metalica.jpg"
+           alt="Cortina metálica enrollable cerrada en local comercial" loading="lazy">
+      <div class="gal-overlay">
+        <span class="gal-tag">// Producto principal</span>
+        <p class="gal-name">Cortina Metálica Enrollable</p>
+      </div>
+    </div>
+    <div class="gal-card">
+      <img src="images/cortina-metalica.jpg"
+           alt="Cortina metálica de acero para bodega industrial" loading="lazy">
+      <div class="gal-overlay">
+        <span class="gal-tag">// Uso industrial</span>
+        <p class="gal-name">Cortina Metálica de Acero</p>
+      </div>
+    </div>
+    <div class="gal-card">
+      <img src="images/motor-electrico.png"
+           alt="Motor tubular eléctrico para cortina metálica" loading="lazy">
+      <div class="gal-overlay">
+        <span class="gal-tag">// Motor eléctrico</span>
+        <p class="gal-name">Motor Tubular para Cortina</p>
+      </div>
+    </div>
+    <div class="gal-card">
+      <img src="images/motor-electrico.png"
+           alt="Motor eléctrico instalación reparación" loading="lazy">
+      <div class="gal-overlay">
+        <span class="gal-tag">// Motor eléctrico</span>
+        <p class="gal-name">Motor Eléctrico · Instalación y Reparación</p>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:2rem" class="reveal">
+    <a href="https://api.whatsapp.com/send?phone=523319757072" class="btn-primary" target="_blank">💬 Ver Trabajos por WhatsApp</a>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <h2 class="cta-band-title">¿Necesita Atención Hoy Mismo?</h2>
+  <p class="cta-band-sub">Escríbanos por WhatsApp ahora — respondemos en minutos y agendamos la visita técnica sin costo.</p>
+  <div class="cta-band-actions">
+    <a href="https://api.whatsapp.com/send?phone=523319757072" class="btn-white" target="_blank">💬 Escribir por WhatsApp</a>
+    <a href="tel:+523319757072" class="btn-outline-white" style="position:relative;z-index:10;cursor:pointer">📞 Llamar Ahora</a>
+  </div>
+</div>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="contact-info reveal">
+    <div class="section-eyebrow">Contáctenos</div>
+    <h2 class="section-h2">Solicite su<br>Presupuesto Gratis</h2>
+    <p class="section-sub">
+      Contáctenos por el medio que prefiera. Le respondemos de inmediato y le enviamos un técnico a domicilio sin costo de visita en toda el área metropolitana de Guadalajara.
+    </p>
+    <div class="contact-methods">
+      <a href="https://api.whatsapp.com/send?phone=523319757072" class="c-method wa-method" target="_blank">
+        <div class="c-method-ico">💬</div>
+        <div>
+          <strong>WhatsApp — Más Rápido</strong>
+          <span>+52 33 1975 7072 · Respuesta en minutos</span>
+        </div>
+      </a>
+      <a href="tel:+523319757072" class="c-method">
+        <div class="c-method-ico">📞</div>
+        <div>
+          <strong>Llamada Directa</strong>
+          <span>+52 33 1975 7072</span>
+        </div>
+      </a>
+      <a href="mailto:cortimotoresgdl@gmail.com" class="c-method">
+        <div class="c-method-ico">✉️</div>
+        <div>
+          <strong>Correo Electrónico</strong>
+          <span>cortimotoresgdl@gmail.com</span>
+        </div>
+      </a>
+      <div class="c-method" style="cursor:default">
+        <div class="c-method-ico">📍</div>
+        <div>
+          <strong>Zona de Servicio</strong>
+          <span>Guadalajara · Zapopan · Tlaquepaque · Tonalá</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-form reveal">
+    <h3 class="form-title">Enviar Mensaje</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label">Nombre</label>
+        <input type="text" class="form-input" placeholder="Su nombre" id="f-name">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Teléfono</label>
+        <input type="tel" class="form-input" placeholder="33 0000 0000" id="f-phone">
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Correo Electrónico <em style="font-style:normal;color:var(--muted);font-size:.65rem">(opcional)</em></label>
+      <input type="email" class="form-input" placeholder="correo@ejemplo.com" id="f-email">
+    </div>
+    <div class="form-group">
+      <label class="form-label">Servicio que necesita</label>
+      <select class="form-select" id="f-service">
+        <option value="" disabled selected>Seleccione un servicio...</option>
+        <option>Fabricación de cortina metálica</option>
+        <option>Instalación de cortina o portón</option>
+        <option>Reparación de cortina metálica</option>
+        <option>Reparación de motor eléctrico</option>
+        <option>Mantenimiento preventivo</option>
+        <option>Automatización de cortina o portón</option>
+        <option>Cambio de piezas y refacciones</option>
+        <option>Portón o cancel doméstico</option>
+        <option>Reemplazo completo</option>
+        <option>No sé todavía / necesito diagnóstico</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Descripción del problema</label>
+      <textarea class="form-textarea" placeholder="Cuéntenos brevemente qué falla o qué necesita..." id="f-desc"></textarea>
+    </div>
+    <button class="form-submit" onclick="enviarWA()">💬 Enviar por WhatsApp</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">Cortimotores GDL <span>CyG</span></div>
+      <p class="footer-desc">Especialistas en cortinas metálicas, automatización de portones y motores eléctricos. Instalación, reparación y mantenimiento a domicilio en toda el área metropolitana de Guadalajara.</p>
+      <a href="https://api.whatsapp.com/send?phone=523319757072" class="btn-wa" target="_blank" style="display:inline-flex">💬 WhatsApp Directo</a>
+    </div>
+    <div class="footer-links">
+      <h4>Servicios</h4>
+      <ul>
+        <li><a href="#servicios">Fabricación de Cortinas</a></li>
+        <li><a href="#servicios">Instalación</a></li>
+        <li><a href="#servicios">Reparación de Motores</a></li>
+        <li><a href="#servicios">Mantenimiento Preventivo</a></li>
+        <li><a href="#servicios">Automatización</a></li>
+        <li><a href="#servicios">Portones y Canceles</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="#nosotros">Quiénes somos</a></li>
+        <li><a href="#problemas">Problemas que resolvemos</a></li>
+        <li><a href="#clientes">A quién atendemos</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="tel:+523319757072">📞 33 1975 7072</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Cortimotores GDL CyG — Guadalajara, Jalisco</span>
+    <div class="footer-tags">
+      <span class="ftag">cortinas metálicas GDL</span>
+      <span class="ftag">automatización portones</span>
+      <span class="ftag">motores para cortina</span>
+      <span class="ftag">reparación cortinas Guadalajara</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WA FLOTANTE -->
+<div class="wa-float">
+  <div class="wa-tooltip">¿Necesita ayuda?<br>¡Escríbanos ahora! 👋</div>
+  <a href="https://api.whatsapp.com/send?phone=523319757072" class="wa-fab" target="_blank" title="Contactar por WhatsApp">💬</a>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
